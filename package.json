@@ -1,0 +1,9 @@
+{
+  "name": "interview-prep-for-insiders-pwa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Large-archive PWA frontend for Interview Prep For Insiders Blogger site",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "sync": "node scripts/sync-blogger.mjs", "build": "npm run sync" }
+}

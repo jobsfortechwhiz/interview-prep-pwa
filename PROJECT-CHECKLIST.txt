@@ -1,0 +1,11 @@
+INTERVIEW PREP FOR INSIDERS PWA
+[ ] Push the extracted project to the new GitHub repository.
+[ ] Import/connect the GitHub repository to GitLab.
+[ ] Connect GitLab to Cloudflare Pages.
+[ ] Set Build command: npm run sync
+[ ] Set Build output directory: public
+[ ] Set NODE_VERSION=22
+[ ] Deploy and verify fetched/archive counts in build log.
+[ ] Replace starter icons with approved Interview Prep icons.
+[ ] Test search, labels, pagination, full article view and offline behavior.
+[ ] Add only public download assets to public/downloads.
